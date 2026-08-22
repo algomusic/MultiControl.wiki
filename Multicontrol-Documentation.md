@@ -51,8 +51,6 @@ MultiControl control;  // default constructor, configure with setPin() and setCo
 
 ## Potentiometer
 
-**Based on:** ResponsiveAnalogRead by Damien Clarke (2016) for potentiometer smoothing
-
 ### Reading
 
 ```cpp
@@ -77,6 +75,8 @@ int readPotChanged();
 Returns the potentiometer value if changed since last read, otherwise `-1`.
 
 ### Smoothing Pipeline
+
+**Based on:** ResponsiveAnalogRead by Damien Clarke (2016) for potentiometer smoothing
 
 Raw readings pass through a 7-stage pipeline:
 
