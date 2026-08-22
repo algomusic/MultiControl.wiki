@@ -2,8 +2,6 @@
 
 A single-header Arduino library for ESP32 GPIO management. MultiControl provides a unified interface for reading multiple input types — potentiometers, buttons, switches, rotary encoders, capacitive touch, and multiplexed buttons — with built-in debouncing, smoothing, and bank (preset) support.
 
-**Based on:** ResponsiveAnalogRead by Damien Clarke (2016) for potentiometer smoothing
-
 ---
 
 ## Table of Contents
@@ -52,6 +50,8 @@ MultiControl control;  // default constructor, configure with setPin() and setCo
 ---
 
 ## Potentiometer
+
+**Based on:** ResponsiveAnalogRead by Damien Clarke (2016) for potentiometer smoothing
 
 ### Reading
 
