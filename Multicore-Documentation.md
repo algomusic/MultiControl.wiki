@@ -29,7 +29,7 @@ A single-header Arduino library for ESP32 GPIO management. MultiControl provides
 | Button | `2` | Digital button with debouncing and gesture detection |
 | Switch | `3` | On/off digital switch |
 | Rotary Encoder | `5` | Rotary encoder with optional push button |
-| Touch | `0` | Capacitive touch sensing (ESP32 only) |
+| Touch | `0` | Capacitive touch sensing (ESP32-S3 optimised) |
 | Multiplexed Button | `4` | Buttons via CD4051 multiplexer |
 
 ---
