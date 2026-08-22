@@ -221,7 +221,7 @@ When enabled, fast turning scales step size from 1 up to `factor`. Slow turning 
 
 ---
 
-## Touch (ESP32)
+## Touch (ESP32-S3 Optimised)
 
 Capacitive touch sensing with three layers of protection against capacitive coupling noise.
 
